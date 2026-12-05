@@ -146,7 +146,7 @@
     },
     {
       "id": "QF-0006",
-      "enabled": false,
+      "enabled": true,
       "type": "announcement",
       "priority": "normal",
       "showPopup": false,
