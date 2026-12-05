@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "enabled": true,
+  "refreshIntervalSeconds": 60,
+  "notifications": [
+    {
+      "id": "QF-0001",
+      "enabled": true,
+      "type": "announcement",
+      "priority": "normal",
+      "showPopup": false,
+      "target": {
+        "type": "all"
+      },
+      "title": {
+        "fa": "اطلاعیه عمومی",
+        "ps": "عمومي خبرتیا",
+        "en": "General Announcement"
+      },
+      "message": {
+        "fa": "بسته‌های جدید اینترنتی فعال گردید.",
+        "ps": "نوي انټرنېټي پکېجونه فعال شول.",
+        "en": "New internet packages are now available."
+      },
+      "image": null,
+      "action": {
+        "type": "screen",
+        "value": "connections"
+      },
+      "publishedAt": "2026-12-05T08:00:00+04:30",
+      "expiresAt": null
+    },
+    {
+      "id": "QF-0002",
+      "enabled": true,
+      "type": "announcement",
+      "priority": "normal",
+      "showPopup": true,
+      "target": {
+        "type": "single",
+        "customerId": 221
+      },
+      "title": {
+        "fa": "اطلاعیه خدمات",
+        "ps": "د خدمتونو خبرتیا",
+        "en": "Service Notification"
+      },
+      "message": {
+        "fa": "لطفاً با بخش خدمات مشترکین تماس بگیرید.",
+        "ps": "مهرباني وکړئ د پېرودونکو خدماتو سره اړیکه ونیسئ.",
+        "en": "Please contact customer support."
+      },
+      "image": null,
+      "action": null,
+      "publishedAt": "2026-12-05T08:00:00+04:30",
+      "expiresAt": null
+    },
+    {
+      "id": "QF-0003",
+      "enabled": true,
+      "type": "announcement",
+      "priority": "normal",
+      "showPopup": true,
+      "target": {
+        "type": "multiple",
+        "customerIds": [
+          221,
+          340,
+          550
+        ]
+      },
+      "title": {
+        "fa": "اطلاعیه خدمات",
+        "ps": "د خدمتونو خبرتیا",
+        "en": "Service Announcement"
+      },
+      "message": {
+        "fa": "اطلاعیه نمونه برای مشترکین مشخص.",
+        "ps": "د ټاکلو پېرودونکو لپاره بېلګه خبرتیا.",
+        "en": "Sample announcement for selected customers."
+      },
+      "image": null,
+      "action": null,
+      "publishedAt": "2026-12-05T08:00:00+04:30",
+      "expiresAt": null
+    },
+    {
+      "id": "QF-0004",
+      "enabled": false,
+      "type": "maintenance",
+      "priority": "high",
+      "showPopup": true,
+      "target": {
+        "type": "range",
+        "from": 1000,
+        "to": 2000
+      },
+      "title": {
+        "fa": "اطلاعیه تخنیکی",
+        "ps": "تخنیکي خبرتیا",
+        "en": "Maintenance Notification"
+      },
+      "message": {
+        "fa": "احتمال قطعی موقت اینترنت وجود دارد.",
+        "ps": "ښايي انټرنېټ لنډمهاله قطع شي.",
+        "en": "Temporary internet interruptions may occur."
+      },
+      "image": null,
+      "action": null,
+      "publishedAt": "2026-12-05T08:00:00+04:30",
+      "expiresAt": null
+    },
+    {
+      "id": "QF-0005",
+      "enabled": false,
+      "type": "announcement",
+      "priority": "normal",
+      "showPopup": false,
+      "target": {
+        "type": "ranges",
+        "ranges": [
+          {
+            "from": 1000,
+            "to": 2000
+          },
+          {
+            "from": 5000,
+            "to": 6000
+          }
+        ]
+      },
+      "title": {
+        "fa": "اطلاعیه شبکه",
+        "ps": "د شبکې خبرتیا",
+        "en": "Network Announcement"
+      },
+      "message": {
+        "fa": "اطلاعیه نمونه برای چند محدوده.",
+        "ps": "د څو محدوده‌وو لپاره بېلګه خبرتیا.",
+        "en": "Sample announcement for multiple ranges."
+      },
+      "image": null,
+      "action": null,
+      "publishedAt": "2026-12-05T08:00:00+04:30",
+      "expiresAt": null
+    },
+    {
+      "id": "QF-0006",
+      "enabled": false,
+      "type": "announcement",
+      "priority": "normal",
+      "showPopup": false,
+      "target": {
+        "type": "exclude",
+        "customerIds": [
+          221,
+          340,
+          550
+        ]
+      },
+      "title": {
+        "fa": "اطلاعیه عمومی",
+        "ps": "عمومي خبرتیا",
+        "en": "General Notice"
+      },
+      "message": {
+        "fa": "اطلاعیه نمونه برای مشترکین.",
+        "ps": "د پېرودونکو لپاره بېلګه خبرتیا.",
+        "en": "Sample notice for customers."
+      },
+      "image": null,
+      "action": null,
+      "publishedAt": "2026-12-05T08:00:00+04:30",
+      "expiresAt": null
+    }
+  ]
+}
