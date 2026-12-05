@@ -1,0 +1,523 @@
+{
+  "schemaVersion": 1,
+  "provider": "Quick Fast",
+  "currency": "AFN",
+  "currencyLabel": {
+    "fa": "افغانی",
+    "ps": "افغانۍ",
+    "en": "AFN"
+  },
+  "timezone": "Asia/Kabul",
+  "contact": {
+    "sales": [
+      "0789759389",
+      "0748394360"
+    ],
+    "finance": "0794527356",
+    "customerService": "0795995671",
+    "supportHours": {
+      "fa": "۲۴ ساعت، ۷ روز هفته",
+      "ps": "۲۴ ساعته، د اونۍ ۷ ورځې",
+      "en": "24/7"
+    },
+    "address": {
+      "fa": "دشت برچی، ایستگاه تانک تیل، مارکیت تجارتی الماس نوین، منزل چهارم دفتر 51",
+      "ps": "دشت برچي، د تانک تېلو تمځای، الماس نوین سوداګریز مارکیټ، څلورم پوړ، دفتر 51",
+      "en": "Dasht-e Barchi, Tank-e Tel stop, Almas Novin Commercial Market, 4th floor, office 51"
+    },
+    "emails": [
+      "info@quickfast.af",
+      "sales@quickfast.af"
+    ]
+  },
+  "services": {
+    "installationFree": true,
+    "equipmentPaidByCustomer": true,
+    "officeEquipmentWholesalePrice": true,
+    "hotspotSetupAvailable": true
+  },
+  "category": {
+    "fa": "نامحدود ۲۴ ساعته",
+    "ps": "۲۴ ساعته نامحدود",
+    "en": "24-hour Unlimited"
+  },
+  "packages": [
+    {
+      "id": "unlimited-24h-01",
+      "name": {
+        "fa": "بسته 1 Mbps",
+        "ps": "د 1 Mbps بسته",
+        "en": "1 Mbps Package"
+      },
+      "description": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "downloadMbps": 1,
+      "uploadMbps": null,
+      "isUnlimited": true,
+      "totalGB": null,
+      "durationMonths": 1,
+      "price": 1000,
+      "isActive": true,
+      "sortOrder": 1,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "previousPrice": 1000,
+      "priceLabel": {
+        "fa": "1000 افغانی",
+        "ps": "1000 افغانۍ",
+        "en": "1000 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": true,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "23:00",
+          "end": "08:00",
+          "speedMultiplier": 2,
+          "downloadMultiplier": null,
+          "uploadMultiplier": null,
+          "freeUsage": false
+        }
+      },
+      "categoryId": "unlimited-24h",
+      "bonusDownloadMbps": 2
+    },
+    {
+      "id": "unlimited-24h-02",
+      "name": {
+        "fa": "بسته 1.5 Mbps",
+        "ps": "د 1.5 Mbps بسته",
+        "en": "1.5 Mbps Package"
+      },
+      "description": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "downloadMbps": 1.5,
+      "uploadMbps": null,
+      "isUnlimited": true,
+      "totalGB": null,
+      "durationMonths": 1,
+      "price": 1400,
+      "isActive": true,
+      "sortOrder": 2,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "previousPrice": 1300,
+      "priceLabel": {
+        "fa": "1400 افغانی",
+        "ps": "1400 افغانۍ",
+        "en": "1400 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": true,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "23:00",
+          "end": "08:00",
+          "speedMultiplier": 2,
+          "downloadMultiplier": null,
+          "uploadMultiplier": null,
+          "freeUsage": false
+        }
+      },
+      "categoryId": "unlimited-24h",
+      "bonusDownloadMbps": 3.0
+    },
+    {
+      "id": "unlimited-24h-03",
+      "name": {
+        "fa": "بسته 2 Mbps",
+        "ps": "د 2 Mbps بسته",
+        "en": "2 Mbps Package"
+      },
+      "description": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "downloadMbps": 2,
+      "uploadMbps": null,
+      "isUnlimited": true,
+      "totalGB": null,
+      "durationMonths": 1,
+      "price": 1800,
+      "isActive": true,
+      "sortOrder": 3,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "previousPrice": 1500,
+      "priceLabel": {
+        "fa": "1800 افغانی",
+        "ps": "1800 افغانۍ",
+        "en": "1800 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": true,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "23:00",
+          "end": "08:00",
+          "speedMultiplier": 2,
+          "downloadMultiplier": null,
+          "uploadMultiplier": null,
+          "freeUsage": false
+        }
+      },
+      "categoryId": "unlimited-24h",
+      "bonusDownloadMbps": 4,
+      "sourceNote": {
+        "fa": "پوستر ۲ مگابیت ساعت ۷ شب تا ۷ صبح را نشان می‌دهد؛ جدول تعرفه ۱۱ شب تا ۸ صبح را ذکر می‌کند. ساعت جدول استفاده شده و نیاز به تأیید دارد.",
+        "ps": "د ۲ مېګابېټ اعلان د شپې ۷ تر سهار ۷ ښيي؛ جدول د شپې ۱۱ تر سهار ۸ ښيي. د جدول وخت کارول شوی او تایید ته اړتیا لري.",
+        "en": "The 2 Mbps poster shows 7 PM–7 AM; the tariff table shows 11 PM–8 AM. Table hours used, pending confirmation."
+      }
+    },
+    {
+      "id": "unlimited-24h-04",
+      "name": {
+        "fa": "بسته 3 Mbps",
+        "ps": "د 3 Mbps بسته",
+        "en": "3 Mbps Package"
+      },
+      "description": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "downloadMbps": 3,
+      "uploadMbps": null,
+      "isUnlimited": true,
+      "totalGB": null,
+      "durationMonths": 1,
+      "price": 2200,
+      "isActive": true,
+      "sortOrder": 4,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "previousPrice": 2000,
+      "priceLabel": {
+        "fa": "2200 افغانی",
+        "ps": "2200 افغانۍ",
+        "en": "2200 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": true,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "23:00",
+          "end": "08:00",
+          "speedMultiplier": 2,
+          "downloadMultiplier": null,
+          "uploadMultiplier": null,
+          "freeUsage": false
+        }
+      },
+      "categoryId": "unlimited-24h",
+      "bonusDownloadMbps": 6
+    },
+    {
+      "id": "unlimited-24h-05",
+      "name": {
+        "fa": "بسته 4 Mbps",
+        "ps": "د 4 Mbps بسته",
+        "en": "4 Mbps Package"
+      },
+      "description": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "downloadMbps": 4,
+      "uploadMbps": null,
+      "isUnlimited": true,
+      "totalGB": null,
+      "durationMonths": 1,
+      "price": 2800,
+      "isActive": true,
+      "sortOrder": 5,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "previousPrice": 2500,
+      "priceLabel": {
+        "fa": "2800 افغانی",
+        "ps": "2800 افغانۍ",
+        "en": "2800 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": true,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "23:00",
+          "end": "08:00",
+          "speedMultiplier": 2,
+          "downloadMultiplier": null,
+          "uploadMultiplier": null,
+          "freeUsage": false
+        }
+      },
+      "categoryId": "unlimited-24h",
+      "bonusDownloadMbps": 8
+    },
+    {
+      "id": "unlimited-24h-06",
+      "name": {
+        "fa": "بسته 5 Mbps",
+        "ps": "د 5 Mbps بسته",
+        "en": "5 Mbps Package"
+      },
+      "description": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "downloadMbps": 5,
+      "uploadMbps": null,
+      "isUnlimited": true,
+      "totalGB": null,
+      "durationMonths": 1,
+      "price": 3500,
+      "isActive": true,
+      "sortOrder": 6,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "previousPrice": 3000,
+      "priceLabel": {
+        "fa": "3500 افغانی",
+        "ps": "3500 افغانۍ",
+        "en": "3500 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": true,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "23:00",
+          "end": "08:00",
+          "speedMultiplier": 2,
+          "downloadMultiplier": null,
+          "uploadMultiplier": null,
+          "freeUsage": false
+        }
+      },
+      "categoryId": "unlimited-24h",
+      "bonusDownloadMbps": 10
+    },
+    {
+      "id": "unlimited-24h-07",
+      "name": {
+        "fa": "بسته 6 Mbps",
+        "ps": "د 6 Mbps بسته",
+        "en": "6 Mbps Package"
+      },
+      "description": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "downloadMbps": 6,
+      "uploadMbps": null,
+      "isUnlimited": true,
+      "totalGB": null,
+      "durationMonths": 1,
+      "price": null,
+      "isActive": true,
+      "sortOrder": 7,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "previousPrice": 3500,
+      "priceLabel": {
+        "fa": "تماس بگیرید",
+        "ps": "اړیکه ونیسئ",
+        "en": "Contact us"
+      },
+      "requiresPriceInquiry": true,
+      "priceSource": "not_in_current_tariff",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": true,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "23:00",
+          "end": "08:00",
+          "speedMultiplier": 2,
+          "downloadMultiplier": null,
+          "uploadMultiplier": null,
+          "freeUsage": false
+        }
+      },
+      "categoryId": "unlimited-24h",
+      "bonusDownloadMbps": 12
+    },
+    {
+      "id": "unlimited-24h-08",
+      "name": {
+        "fa": "بسته 10 Mbps",
+        "ps": "د 10 Mbps بسته",
+        "en": "10 Mbps Package"
+      },
+      "description": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "downloadMbps": 10,
+      "uploadMbps": null,
+      "isUnlimited": true,
+      "totalGB": null,
+      "durationMonths": 1,
+      "price": 7000,
+      "isActive": true,
+      "sortOrder": 8,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "ساعات ۱۱ شب تا ۸ صبح، سرعت دو برابر",
+        "ps": "د شپې ۱۱ بجو څخه د سهار ۸ بجو پورې دوه برابره سرعت",
+        "en": "Double speed from 11 PM to 8 AM"
+      },
+      "previousPrice": 6500,
+      "priceLabel": {
+        "fa": "7000 افغانی",
+        "ps": "7000 افغانۍ",
+        "en": "7000 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": true,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "23:00",
+          "end": "08:00",
+          "speedMultiplier": 2,
+          "downloadMultiplier": null,
+          "uploadMultiplier": null,
+          "freeUsage": false
+        }
+      },
+      "categoryId": "unlimited-24h",
+      "bonusDownloadMbps": 20
+    }
+  ]
+}

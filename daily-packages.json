@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "provider": "Quick Fast",
+  "currency": "AFN",
+  "currencyLabel": {
+    "fa": "افغانی",
+    "ps": "افغانۍ",
+    "en": "AFN"
+  },
+  "timezone": "Asia/Kabul",
+  "contact": {
+    "sales": [
+      "0789759389",
+      "0748394360"
+    ],
+    "finance": "0794527356",
+    "customerService": "0795995671",
+    "supportHours": {
+      "fa": "۲۴ ساعت، ۷ روز هفته",
+      "ps": "۲۴ ساعته، د اونۍ ۷ ورځې",
+      "en": "24/7"
+    },
+    "address": {
+      "fa": "دشت برچی، ایستگاه تانک تیل، مارکیت تجارتی الماس نوین، منزل چهارم دفتر 51",
+      "ps": "دشت برچي، د تانک تېلو تمځای، الماس نوین سوداګریز مارکیټ، څلورم پوړ، دفتر 51",
+      "en": "Dasht-e Barchi, Tank-e Tel stop, Almas Novin Commercial Market, 4th floor, office 51"
+    },
+    "emails": [
+      "info@quickfast.af",
+      "sales@quickfast.af"
+    ]
+  },
+  "services": {
+    "installationFree": true,
+    "equipmentPaidByCustomer": true,
+    "officeEquipmentWholesalePrice": true,
+    "hotspotSetupAvailable": true
+  },
+  "category": {
+    "fa": "نامحدود دفتری",
+    "ps": "دفتري نامحدود",
+    "en": "Office Unlimited"
+  },
+  "packages": [
+    {
+      "id": "office-unlimited-01",
+      "name": {
+        "fa": "بسته 2 Mbps",
+        "ps": "د 2 Mbps بسته",
+        "en": "2 Mbps Package"
+      },
+      "description": {
+        "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+        "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+        "en": "6 AM to 6 PM, double upload speed"
+      },
+      "downloadMbps": 2,
+      "uploadMbps": null,
+      "isUnlimited": true,
+      "totalGB": null,
+      "durationMonths": 1,
+      "price": 1000,
+      "isActive": true,
+      "sortOrder": 1,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+        "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+        "en": "6 AM to 6 PM, double upload speed"
+      },
+      "previousPrice": 1000,
+      "priceLabel": {
+        "fa": "1000 افغانی",
+        "ps": "1000 افغانۍ",
+        "en": "1000 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": true,
+        "accessHours": {
+          "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+          "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+          "en": "6 AM to 6 PM, double upload speed"
+        },
+        "accessWindow": {
+          "start": "06:00",
+          "end": "18:00"
+        },
+        "bonus": {
+          "start": "06:00",
+          "end": "18:00",
+          "uploadMultiplier": 2,
+          "downloadMultiplier": null,
+          "freeUsage": false
+        }
+      },
+      "categoryId": "office-unlimited"
+    },
+    {
+      "id": "office-unlimited-02",
+      "name": {
+        "fa": "بسته 3 Mbps",
+        "ps": "د 3 Mbps بسته",
+        "en": "3 Mbps Package"
+      },
+      "description": {
+        "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+        "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+        "en": "6 AM to 6 PM, double upload speed"
+      },
+      "downloadMbps": 3,
+      "uploadMbps": null,
+      "isUnlimited": true,
+      "totalGB": null,
+      "durationMonths": 1,
+      "price": 1400,
+      "isActive": true,
+      "sortOrder": 2,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+        "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+        "en": "6 AM to 6 PM, double upload speed"
+      },
+      "previousPrice": 1400,
+      "priceLabel": {
+        "fa": "1400 افغانی",
+        "ps": "1400 افغانۍ",
+        "en": "1400 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": true,
+        "accessHours": {
+          "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+          "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+          "en": "6 AM to 6 PM, double upload speed"
+        },
+        "accessWindow": {
+          "start": "06:00",
+          "end": "18:00"
+        },
+        "bonus": {
+          "start": "06:00",
+          "end": "18:00",
+          "uploadMultiplier": 2,
+          "downloadMultiplier": null,
+          "freeUsage": false
+        }
+      },
+      "categoryId": "office-unlimited"
+    },
+    {
+      "id": "office-unlimited-03",
+      "name": {
+        "fa": "بسته 4 Mbps",
+        "ps": "د 4 Mbps بسته",
+        "en": "4 Mbps Package"
+      },
+      "description": {
+        "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+        "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+        "en": "6 AM to 6 PM, double upload speed"
+      },
+      "downloadMbps": 4,
+      "uploadMbps": null,
+      "isUnlimited": true,
+      "totalGB": null,
+      "durationMonths": 1,
+      "price": 1700,
+      "isActive": true,
+      "sortOrder": 3,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+        "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+        "en": "6 AM to 6 PM, double upload speed"
+      },
+      "previousPrice": 1800,
+      "priceLabel": {
+        "fa": "1700 افغانی",
+        "ps": "1700 افغانۍ",
+        "en": "1700 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": true,
+        "accessHours": {
+          "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+          "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+          "en": "6 AM to 6 PM, double upload speed"
+        },
+        "accessWindow": {
+          "start": "06:00",
+          "end": "18:00"
+        },
+        "bonus": {
+          "start": "06:00",
+          "end": "18:00",
+          "uploadMultiplier": 2,
+          "downloadMultiplier": null,
+          "freeUsage": false
+        }
+      },
+      "categoryId": "office-unlimited"
+    },
+    {
+      "id": "office-unlimited-04",
+      "name": {
+        "fa": "بسته 6 Mbps",
+        "ps": "د 6 Mbps بسته",
+        "en": "6 Mbps Package"
+      },
+      "description": {
+        "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+        "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+        "en": "6 AM to 6 PM, double upload speed"
+      },
+      "downloadMbps": 6,
+      "uploadMbps": null,
+      "isUnlimited": true,
+      "totalGB": null,
+      "durationMonths": 1,
+      "price": null,
+      "isActive": true,
+      "sortOrder": 4,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+        "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+        "en": "6 AM to 6 PM, double upload speed"
+      },
+      "previousPrice": 2500,
+      "priceLabel": {
+        "fa": "تماس بگیرید",
+        "ps": "اړیکه ونیسئ",
+        "en": "Contact us"
+      },
+      "requiresPriceInquiry": true,
+      "priceSource": "not_in_current_tariff",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": true,
+        "accessHours": {
+          "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+          "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+          "en": "6 AM to 6 PM, double upload speed"
+        },
+        "accessWindow": {
+          "start": "06:00",
+          "end": "18:00"
+        },
+        "bonus": {
+          "start": "06:00",
+          "end": "18:00",
+          "uploadMultiplier": 2,
+          "downloadMultiplier": null,
+          "freeUsage": false
+        }
+      },
+      "categoryId": "office-unlimited"
+    },
+    {
+      "id": "office-unlimited-05",
+      "name": {
+        "fa": "بسته 10 Mbps",
+        "ps": "د 10 Mbps بسته",
+        "en": "10 Mbps Package"
+      },
+      "description": {
+        "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+        "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+        "en": "6 AM to 6 PM, double upload speed"
+      },
+      "downloadMbps": 10,
+      "uploadMbps": null,
+      "isUnlimited": true,
+      "totalGB": null,
+      "durationMonths": 1,
+      "price": 4500,
+      "isActive": true,
+      "sortOrder": 5,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+        "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+        "en": "6 AM to 6 PM, double upload speed"
+      },
+      "previousPrice": 4500,
+      "priceLabel": {
+        "fa": "4500 افغانی",
+        "ps": "4500 افغانۍ",
+        "en": "4500 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": true,
+        "accessHours": {
+          "fa": "از ۶ صبح تا ۶ شام، آپلود دو برابر",
+          "ps": "د سهار ۶ څخه تر ماښام ۶ پورې، دوه برابره اپلوډ",
+          "en": "6 AM to 6 PM, double upload speed"
+        },
+        "accessWindow": {
+          "start": "06:00",
+          "end": "18:00"
+        },
+        "bonus": {
+          "start": "06:00",
+          "end": "18:00",
+          "uploadMultiplier": 2,
+          "downloadMultiplier": null,
+          "freeUsage": false
+        }
+      },
+      "categoryId": "office-unlimited"
+    }
+  ]
+}

@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "provider": "Quick Fast",
+  "currency": "AFN",
+  "currencyLabel": {
+    "fa": "افغانی",
+    "ps": "افغانۍ",
+    "en": "AFN"
+  },
+  "timezone": "Asia/Kabul",
+  "contact": {
+    "sales": [
+      "0789759389",
+      "0748394360"
+    ],
+    "finance": "0794527356",
+    "customerService": "0795995671",
+    "supportHours": {
+      "fa": "۲۴ ساعت، ۷ روز هفته",
+      "ps": "۲۴ ساعته، د اونۍ ۷ ورځې",
+      "en": "24/7"
+    },
+    "address": {
+      "fa": "دشت برچی، ایستگاه تانک تیل، مارکیت تجارتی الماس نوین، منزل چهارم دفتر 51",
+      "ps": "دشت برچي، د تانک تېلو تمځای، الماس نوین سوداګریز مارکیټ، څلورم پوړ، دفتر 51",
+      "en": "Dasht-e Barchi, Tank-e Tel stop, Almas Novin Commercial Market, 4th floor, office 51"
+    },
+    "emails": [
+      "info@quickfast.af",
+      "sales@quickfast.af"
+    ]
+  },
+  "services": {
+    "installationFree": true,
+    "equipmentPaidByCustomer": true,
+    "officeEquipmentWholesalePrice": true,
+    "hotspotSetupAvailable": true
+  },
+  "category": {
+    "fa": "بسته‌های حجمی",
+    "ps": "حجمي بستې",
+    "en": "Volume packages"
+  },
+  "packages": [
+    {
+      "id": "limited-24h-01",
+      "name": {
+        "fa": "بسته 80 GB",
+        "ps": "د 80 GB بسته",
+        "en": "80 GB Package"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "downloadMbps": 2,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 80,
+      "durationMonths": 1,
+      "price": 700,
+      "isActive": true,
+      "sortOrder": 1,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "previousPrice": 600,
+      "priceLabel": {
+        "fa": "700 افغانی",
+        "ps": "700 افغانۍ",
+        "en": "700 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "downloadMultiplier": 2,
+          "uploadMultiplier": null,
+          "freeUsage": true
+        }
+      },
+      "categoryId": "limited-24h"
+    },
+    {
+      "id": "limited-24h-02",
+      "name": {
+        "fa": "بسته 100 GB",
+        "ps": "د 100 GB بسته",
+        "en": "100 GB Package"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "downloadMbps": 4,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 100,
+      "durationMonths": 1,
+      "price": null,
+      "isActive": true,
+      "sortOrder": 2,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "previousPrice": 800,
+      "priceLabel": {
+        "fa": "تماس بگیرید",
+        "ps": "اړیکه ونیسئ",
+        "en": "Contact us"
+      },
+      "requiresPriceInquiry": true,
+      "priceSource": "not_in_current_tariff",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "downloadMultiplier": 2,
+          "uploadMultiplier": null,
+          "freeUsage": true
+        }
+      },
+      "categoryId": "limited-24h"
+    },
+    {
+      "id": "limited-24h-03",
+      "name": {
+        "fa": "بسته 120 GB",
+        "ps": "د 120 GB بسته",
+        "en": "120 GB Package"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "downloadMbps": 3,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 120,
+      "durationMonths": 1,
+      "price": 1000,
+      "isActive": true,
+      "sortOrder": 3,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "previousPrice": 1000,
+      "priceLabel": {
+        "fa": "1000 افغانی",
+        "ps": "1000 افغانۍ",
+        "en": "1000 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "downloadMultiplier": 2,
+          "uploadMultiplier": null,
+          "freeUsage": true
+        }
+      },
+      "categoryId": "limited-24h"
+    },
+    {
+      "id": "limited-24h-04",
+      "name": {
+        "fa": "بسته 150 GB",
+        "ps": "د 150 GB بسته",
+        "en": "150 GB Package"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "downloadMbps": 3,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 150,
+      "durationMonths": 1,
+      "price": 1300,
+      "isActive": true,
+      "sortOrder": 4,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "previousPrice": 1200,
+      "priceLabel": {
+        "fa": "1300 افغانی",
+        "ps": "1300 افغانۍ",
+        "en": "1300 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "downloadMultiplier": 2,
+          "uploadMultiplier": null,
+          "freeUsage": true
+        }
+      },
+      "categoryId": "limited-24h"
+    },
+    {
+      "id": "limited-24h-05",
+      "name": {
+        "fa": "بسته 200 GB",
+        "ps": "د 200 GB بسته",
+        "en": "200 GB Package"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "downloadMbps": 4,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 200,
+      "durationMonths": 1,
+      "price": 1600,
+      "isActive": true,
+      "sortOrder": 5,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "previousPrice": 1500,
+      "priceLabel": {
+        "fa": "1600 افغانی",
+        "ps": "1600 افغانۍ",
+        "en": "1600 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "downloadMultiplier": 2,
+          "uploadMultiplier": null,
+          "freeUsage": true
+        }
+      },
+      "categoryId": "limited-24h"
+    },
+    {
+      "id": "limited-24h-06",
+      "name": {
+        "fa": "بسته 250 GB",
+        "ps": "د 250 GB بسته",
+        "en": "250 GB Package"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "downloadMbps": 4,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 250,
+      "durationMonths": 1,
+      "price": null,
+      "isActive": true,
+      "sortOrder": 6,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "previousPrice": 1800,
+      "priceLabel": {
+        "fa": "تماس بگیرید",
+        "ps": "اړیکه ونیسئ",
+        "en": "Contact us"
+      },
+      "requiresPriceInquiry": true,
+      "priceSource": "not_in_current_tariff",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "downloadMultiplier": 2,
+          "uploadMultiplier": null,
+          "freeUsage": true
+        }
+      },
+      "categoryId": "limited-24h"
+    },
+    {
+      "id": "limited-24h-07",
+      "name": {
+        "fa": "بسته 300 GB",
+        "ps": "د 300 GB بسته",
+        "en": "300 GB Package"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "downloadMbps": 5,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 300,
+      "durationMonths": 1,
+      "price": 2000,
+      "isActive": true,
+      "sortOrder": 7,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "previousPrice": 2000,
+      "priceLabel": {
+        "fa": "2000 افغانی",
+        "ps": "2000 افغانۍ",
+        "en": "2000 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "downloadMultiplier": 2,
+          "uploadMultiplier": null,
+          "freeUsage": true
+        }
+      },
+      "categoryId": "limited-24h"
+    },
+    {
+      "id": "limited-24h-08",
+      "name": {
+        "fa": "بسته 400 GB",
+        "ps": "د 400 GB بسته",
+        "en": "400 GB Package"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "downloadMbps": 5,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 400,
+      "durationMonths": 1,
+      "price": 2500,
+      "isActive": true,
+      "sortOrder": 8,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "previousPrice": 2500,
+      "priceLabel": {
+        "fa": "2500 افغانی",
+        "ps": "2500 افغانۍ",
+        "en": "2500 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "downloadMultiplier": 2,
+          "uploadMultiplier": null,
+          "freeUsage": true
+        }
+      },
+      "categoryId": "limited-24h"
+    },
+    {
+      "id": "limited-24h-09",
+      "name": {
+        "fa": "بسته 500 GB",
+        "ps": "د 500 GB بسته",
+        "en": "500 GB Package"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "downloadMbps": 5,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 500,
+      "durationMonths": 1,
+      "price": null,
+      "isActive": true,
+      "sortOrder": 9,
+      "durationLabel": {
+        "fa": "یک ماه",
+        "ps": "یوه میاشت",
+        "en": "1 Month"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان، با سرعت دو برابر ویژه دانلود شب",
+        "ps": "د شپې ۱۲ څخه د سهار ۷ پورې وړیا، د شپې ډاونلوډ دوه برابره سرعت",
+        "en": "Free from midnight to 7 AM, with double nighttime download speed"
+      },
+      "previousPrice": 3000,
+      "priceLabel": {
+        "fa": "تماس بگیرید",
+        "ps": "اړیکه ونیسئ",
+        "en": "Contact us"
+      },
+      "requiresPriceInquiry": true,
+      "priceSource": "not_in_current_tariff",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": {
+          "fa": "۲۴ ساعت شبانه‌روز",
+          "ps": "۲۴ ساعته",
+          "en": "24 hours a day"
+        },
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "downloadMultiplier": 2,
+          "uploadMultiplier": null,
+          "freeUsage": true
+        }
+      },
+      "categoryId": "limited-24h"
+    },
+    {
+      "id": "long-term-01",
+      "name": {
+        "fa": "بسته 300 GB – 2 ماه",
+        "ps": "د 300 GB بسته – 2 میاشتې",
+        "en": "300 GB – 2 months"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان",
+        "ps": "د شپې ۱۲ تر سهار ۷ وړیا",
+        "en": "Free from midnight to 7 AM"
+      },
+      "downloadMbps": 4,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 300,
+      "durationMonths": 2,
+      "price": 2200,
+      "isActive": true,
+      "sortOrder": 1,
+      "durationLabel": {
+        "fa": "2 ماه",
+        "ps": "2 میاشتې",
+        "en": "2 months"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان",
+        "ps": "د شپې ۱۲ تر سهار ۷ وړیا",
+        "en": "Free from midnight to 7 AM"
+      },
+      "previousPrice": 2100,
+      "priceLabel": {
+        "fa": "2200 افغانی",
+        "ps": "2200 افغانۍ",
+        "en": "2200 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": null,
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "freeUsage": true,
+          "downloadMultiplier": null,
+          "uploadMultiplier": null
+        }
+      },
+      "categoryId": "long-term"
+    },
+    {
+      "id": "long-term-02",
+      "name": {
+        "fa": "بسته 500 GB – 2 ماه",
+        "ps": "د 500 GB بسته – 2 میاشتې",
+        "en": "500 GB – 2 months"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان",
+        "ps": "د شپې ۱۲ تر سهار ۷ وړیا",
+        "en": "Free from midnight to 7 AM"
+      },
+      "downloadMbps": 4,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 500,
+      "durationMonths": 2,
+      "price": 3200,
+      "isActive": true,
+      "sortOrder": 2,
+      "durationLabel": {
+        "fa": "2 ماه",
+        "ps": "2 میاشتې",
+        "en": "2 months"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان",
+        "ps": "د شپې ۱۲ تر سهار ۷ وړیا",
+        "en": "Free from midnight to 7 AM"
+      },
+      "previousPrice": 3100,
+      "priceLabel": {
+        "fa": "3200 افغانی",
+        "ps": "3200 افغانۍ",
+        "en": "3200 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": null,
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "freeUsage": true,
+          "downloadMultiplier": null,
+          "uploadMultiplier": null
+        }
+      },
+      "categoryId": "long-term"
+    },
+    {
+      "id": "long-term-03",
+      "name": {
+        "fa": "بسته 900 GB – 3 ماه",
+        "ps": "د 900 GB بسته – 3 میاشتې",
+        "en": "900 GB – 3 months"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان",
+        "ps": "د شپې ۱۲ تر سهار ۷ وړیا",
+        "en": "Free from midnight to 7 AM"
+      },
+      "downloadMbps": 4,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 900,
+      "durationMonths": 3,
+      "price": 5000,
+      "isActive": true,
+      "sortOrder": 3,
+      "durationLabel": {
+        "fa": "3 ماه",
+        "ps": "3 میاشتې",
+        "en": "3 months"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان",
+        "ps": "د شپې ۱۲ تر سهار ۷ وړیا",
+        "en": "Free from midnight to 7 AM"
+      },
+      "previousPrice": 4500,
+      "priceLabel": {
+        "fa": "5000 افغانی",
+        "ps": "5000 افغانۍ",
+        "en": "5000 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": null,
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "freeUsage": true,
+          "downloadMultiplier": null,
+          "uploadMultiplier": null
+        }
+      },
+      "categoryId": "long-term"
+    },
+    {
+      "id": "long-term-04",
+      "name": {
+        "fa": "بسته 2000 GB – 6 ماه",
+        "ps": "د 2000 GB بسته – 6 میاشتې",
+        "en": "2000 GB – 6 months"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان",
+        "ps": "د شپې ۱۲ تر سهار ۷ وړیا",
+        "en": "Free from midnight to 7 AM"
+      },
+      "downloadMbps": 4,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 2000,
+      "durationMonths": 6,
+      "price": 8000,
+      "isActive": true,
+      "sortOrder": 4,
+      "durationLabel": {
+        "fa": "6 ماه",
+        "ps": "6 میاشتې",
+        "en": "6 months"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان",
+        "ps": "د شپې ۱۲ تر سهار ۷ وړیا",
+        "en": "Free from midnight to 7 AM"
+      },
+      "previousPrice": 8000,
+      "priceLabel": {
+        "fa": "8000 افغانی",
+        "ps": "8000 افغانۍ",
+        "en": "8000 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": null,
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "freeUsage": true,
+          "downloadMultiplier": null,
+          "uploadMultiplier": null
+        }
+      },
+      "categoryId": "long-term"
+    },
+    {
+      "id": "long-term-05",
+      "name": {
+        "fa": "بسته 3000 GB – یک سال",
+        "ps": "د 3000 GB بسته – یو کال",
+        "en": "3000 GB – 1 year"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان",
+        "ps": "د شپې ۱۲ تر سهار ۷ وړیا",
+        "en": "Free from midnight to 7 AM"
+      },
+      "downloadMbps": 4,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 3000,
+      "durationMonths": 12,
+      "price": 11000,
+      "isActive": true,
+      "sortOrder": 5,
+      "durationLabel": {
+        "fa": "یک سال",
+        "ps": "یو کال",
+        "en": "1 year"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان",
+        "ps": "د شپې ۱۲ تر سهار ۷ وړیا",
+        "en": "Free from midnight to 7 AM"
+      },
+      "previousPrice": 11000,
+      "priceLabel": {
+        "fa": "11000 افغانی",
+        "ps": "11000 افغانۍ",
+        "en": "11000 AFN"
+      },
+      "requiresPriceInquiry": false,
+      "priceSource": "current_tariff_image",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": null,
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "freeUsage": true,
+          "downloadMultiplier": null,
+          "uploadMultiplier": null
+        }
+      },
+      "categoryId": "long-term"
+    },
+    {
+      "id": "long-term-06",
+      "name": {
+        "fa": "بسته 4000 GB – یک سال",
+        "ps": "د 4000 GB بسته – یو کال",
+        "en": "4000 GB – 1 year"
+      },
+      "description": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان",
+        "ps": "د شپې ۱۲ تر سهار ۷ وړیا",
+        "en": "Free from midnight to 7 AM"
+      },
+      "downloadMbps": 4,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 4000,
+      "durationMonths": 12,
+      "price": null,
+      "isActive": true,
+      "sortOrder": 6,
+      "durationLabel": {
+        "fa": "یک سال",
+        "ps": "یو کال",
+        "en": "1 year"
+      },
+      "usageHoursLabel": {
+        "fa": "از ۱۲ شب تا ۷ صبح رایگان",
+        "ps": "د شپې ۱۲ تر سهار ۷ وړیا",
+        "en": "Free from midnight to 7 AM"
+      },
+      "previousPrice": 12000,
+      "priceLabel": {
+        "fa": "تماس بگیرید",
+        "ps": "اړیکه ونیسئ",
+        "en": "Contact us"
+      },
+      "requiresPriceInquiry": true,
+      "priceSource": "not_in_current_tariff",
+      "contactPhone": "0789759389",
+      "service": {
+        "dedicated": null,
+        "accessHours": null,
+        "accessWindow": null,
+        "bonus": {
+          "start": "00:00",
+          "end": "07:00",
+          "freeUsage": true,
+          "downloadMultiplier": null,
+          "uploadMultiplier": null
+        }
+      },
+      "categoryId": "long-term"
+    }
+  ]
+}

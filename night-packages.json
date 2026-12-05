@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "provider": "Quick Fast",
+  "currency": "AFN",
+  "currencyLabel": {
+    "fa": "افغانی",
+    "ps": "افغانۍ",
+    "en": "AFN"
+  },
+  "timezone": "Asia/Kabul",
+  "contact": {
+    "sales": [
+      "0789759389",
+      "0748394360"
+    ],
+    "finance": "0794527356",
+    "customerService": "0795995671",
+    "supportHours": {
+      "fa": "۲۴ ساعت، ۷ روز هفته",
+      "ps": "۲۴ ساعته، د اونۍ ۷ ورځې",
+      "en": "24/7"
+    },
+    "address": {
+      "fa": "دشت برچی، ایستگاه تانک تیل، مارکیت تجارتی الماس نوین، منزل چهارم دفتر 51",
+      "ps": "دشت برچي، د تانک تېلو تمځای، الماس نوین سوداګریز مارکیټ، څلورم پوړ، دفتر 51",
+      "en": "Dasht-e Barchi, Tank-e Tel stop, Almas Novin Commercial Market, 4th floor, office 51"
+    },
+    "emails": [
+      "info@quickfast.af",
+      "sales@quickfast.af"
+    ]
+  },
+  "services": {
+    "installationFree": true,
+    "equipmentPaidByCustomer": true,
+    "officeEquipmentWholesalePrice": true,
+    "hotspotSetupAvailable": true
+  },
+  "category": {
+    "fa": "بسته‌های شبانه",
+    "ps": "د شپې بستې",
+    "en": "Night packages"
+  },
+  "packages": [
+    {
+      "id": "night-01",
+      "categoryId": "night",
+      "name": {
+        "fa": "شبانه استاندارد",
+        "ps": "معیاري شپنۍ بسته",
+        "en": "Standard Night"
+      },
+      "description": {
+        "fa": "بسته‌های نمونه شبانه؛ شرایط و قیمت نیاز به تأیید دارد",
+        "ps": "د شپې بېلګې؛ بیه او شرایط تایید ته اړتیا لري",
+        "en": "Night package examples; terms and prices require confirmation"
+      },
+      "downloadMbps": 5,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 5,
+      "durationMonths": null,
+      "durationDays": 1,
+      "durationLabel": {
+        "fa": "یک شب",
+        "ps": "یوه شپه",
+        "en": "One night"
+      },
+      "price": null,
+      "priceLabel": {
+        "fa": "تماس بگیرید",
+        "ps": "اړیکه ونیسئ",
+        "en": "Contact us"
+      },
+      "requiresPriceInquiry": true,
+      "priceSource": "unconfirmed_ui_example",
+      "contactPhone": "0789759389",
+      "isActive": true,
+      "sortOrder": 1,
+      "usageHoursLabel": {
+        "fa": "برای ساعات استفاده تماس بگیرید",
+        "ps": "د کارولو وخت لپاره اړیکه ونیسئ",
+        "en": "Contact us for usage hours"
+      },
+      "service": {
+        "dedicated": null,
+        "accessHours": null,
+        "accessWindow": null,
+        "bonus": null
+      },
+      "isConfirmed": false
+    },
+    {
+      "id": "night-02",
+      "categoryId": "night",
+      "name": {
+        "fa": "شبانه ویژه",
+        "ps": "ځانګړې شپنۍ بسته",
+        "en": "Premium Night"
+      },
+      "description": {
+        "fa": "بسته‌های نمونه شبانه؛ شرایط و قیمت نیاز به تأیید دارد",
+        "ps": "د شپې بېلګې؛ بیه او شرایط تایید ته اړتیا لري",
+        "en": "Night package examples; terms and prices require confirmation"
+      },
+      "downloadMbps": 10,
+      "uploadMbps": null,
+      "isUnlimited": false,
+      "totalGB": 10,
+      "durationMonths": null,
+      "durationDays": 1,
+      "durationLabel": {
+        "fa": "یک شب",
+        "ps": "یوه شپه",
+        "en": "One night"
+      },
+      "price": null,
+      "priceLabel": {
+        "fa": "تماس بگیرید",
+        "ps": "اړیکه ونیسئ",
+        "en": "Contact us"
+      },
+      "requiresPriceInquiry": true,
+      "priceSource": "unconfirmed_ui_example",
+      "contactPhone": "0789759389",
+      "isActive": true,
+      "sortOrder": 2,
+      "usageHoursLabel": {
+        "fa": "برای ساعات استفاده تماس بگیرید",
+        "ps": "د کارولو وخت لپاره اړیکه ونیسئ",
+        "en": "Contact us for usage hours"
+      },
+      "service": {
+        "dedicated": null,
+        "accessHours": null,
+        "accessWindow": null,
+        "bonus": null
+      },
+      "isConfirmed": false
+    }
+  ]
+}
